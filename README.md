@@ -1,5 +1,5 @@
 # TUGAS UAS SISTEM BASIS DATA
-Penerapan MySQL, NoSQL, dan Vector Database untuk Optimalisasi Pengelolaan Data dan Pencarian Cerdas pada Sistem Smart Tourism Sulawesi Utara
+Penerapan MySQL, NoSQL, dan Vector Database untuk Optimalisasi Pengelolaan Data dan Pencarian Cerdas
 
 ## 👥 Anggota Kelompok
 - Kingly Injilio Zizou Watuseke (241011060070)
